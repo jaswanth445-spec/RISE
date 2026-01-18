@@ -1,0 +1,7 @@
+{
+  "name": "Rise: Success Mentor",
+  "description": "A comprehensive success coaching platform for teens and kids, providing AI-driven guidance on diet, finance, career planning, and personal growth to help them become successful and disciplined individuals.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
